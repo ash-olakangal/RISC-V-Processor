@@ -1,4 +1,4 @@
-from tohex import RISCVAssembler, print_results, export_hex
+from rv32assembler import RISCVAssembler, print_results, export_hex
 
 asm = RISCVAssembler()
 with open("./test.asm", "r") as file:
